@@ -1,1 +1,1 @@
-{"schemaVersion":1,"label":"Coverage","message":"92.4%","color":"green"}
+{"schemaVersion":1,"label":"Coverage","message":"92.1%","color":"green"}
